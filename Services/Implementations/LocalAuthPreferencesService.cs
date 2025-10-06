@@ -1,6 +1,4 @@
-﻿using System.Runtime.Versioning;
-
-namespace MauiShared.Services;
+﻿namespace MauiShared.Services;
 
 [Flags]
 public enum LocalAuthMethod
